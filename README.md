@@ -6,6 +6,7 @@ It offers the Holy Qur’an with multiple translations and recitation, an extens
 🔗 **Live App**: https://nawairasajjad-hidayah-app-main-hfqz8h.streamlit.app/Surah
 
 ✨**Key Features**
+
 📖 **Qur’an**
 
 Browse the entire Qur’an organized by Surah.
@@ -44,12 +45,19 @@ Prayer Time Page → Get updated timings for Fajr, Dhuhr, Asr, Maghrib, and Isha
 
 🛠️ **Tech Stack & Tools**
 Tool / Library	Purpose
+
 Streamlit	Web framework & page navigation
+
 pandas	Data formatting & API response handling
+
 requests / httpx	API calls (Qur’an, Hadith, Prayer Times)
+
 Qur’an & Hadith APIs	Provide verses, translations & recitations
+
 AlAdhan API	Global prayer schedules
+
 Python Standard Lib	Core logic (date, time, utils)
+
 🚀 **How It Works**
 Navigation Flow
 
