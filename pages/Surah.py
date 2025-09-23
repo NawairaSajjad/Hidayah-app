@@ -1,6 +1,6 @@
 import streamlit as st
 import requests
-from playsound import playsound
+# from playsound import playsound
 
 class Surah:
     surahNum = 0
