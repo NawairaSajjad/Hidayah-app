@@ -46,7 +46,7 @@ class Surah:
         if response.status_code == 200 :
                 listen = response.json()["data"]["ayahs"]
                 for i in listen :
-                    playsound(i["audio"])
+                    st.audio(i["audio"])
 
 st.title("Recite Surah")
 num = st.number_input("enter surah number : ")
