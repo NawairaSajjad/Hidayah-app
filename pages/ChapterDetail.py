@@ -9,8 +9,10 @@ class ChapterDetail:
             details = response.json()["hadiths"]["data"]
             st.subheader("hadiths")
             for i in details :
+                st.subheader(f"hadith :{i["hadithNumber"]}\n",)
                 st.write(i["hadithArabic"] )
-                st.write(i["hadithEnglish"])
+                st.write(f"English translation :",i["hadithEnglish"])
+                st.write(f"Urdu translation :",i["hadithUrdu"])
                 
 obj = ChapterDetail()
 if "chapterNumber" in st.session_state:
